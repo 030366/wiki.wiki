@@ -1,4 +1,4 @@
-#/************** funcion para formato de fechas *****///////////    
+###/************** funcion para formato de fechas *****///////////    
 ***
 
 function format_fecha($fecha){    
